@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مشاور پلاس</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#10224A">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Aref+Ruqaa:wght@700&family=Montserrat:wght@600;700&family=Vazirmatn:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hw" id="hd">
+  <div class="hr1">
+    <button class="lg" data-h="home" aria-label="مشاور پلاس">
+      <svg class="lgm" viewBox="0 0 512 512" aria-hidden="true">
+<defs>
+<linearGradient id="hl_bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1D3B7A"/><stop offset=".55" stop-color="#0F2250"/><stop offset="1" stop-color="#06112B"/></linearGradient>
+<radialGradient id="hl_gl" cx=".5" cy=".36" r=".62"><stop offset="0" stop-color="#4A72C4" stop-opacity=".6"/><stop offset="1" stop-color="#4A72C4" stop-opacity="0"/></radialGradient>
+<linearGradient id="hl_gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBE9AE"/><stop offset=".45" stop-color="#D8B25A"/><stop offset="1" stop-color="#8F6A22"/></linearGradient>
+<linearGradient id="hl_sv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#C7CED8"/><stop offset="1" stop-color="#8E98A6"/></linearGradient>
+<mask id="hl_pm"><rect width="512" height="512" fill="#fff"/><rect x="238" y="262" width="36" height="112" rx="8" fill="#000"/><rect x="200" y="300" width="112" height="36" rx="8" fill="#000"/></mask>
+</defs>
+<rect width="512" height="512" rx="118" fill="url(#hl_bg)"/>
+<rect width="512" height="512" rx="118" fill="url(#hl_gl)"/>
+<rect x="14" y="14" width="484" height="484" rx="106" fill="none" stroke="url(#hl_sv)" stroke-width="2.5" opacity=".5"/>
+<g fill="#fff" opacity=".08"><rect x="50" y="262" width="56" height="160" rx="4"/><rect x="114" y="222" width="40" height="200" rx="4"/><rect x="358" y="222" width="40" height="200" rx="4"/><rect x="406" y="262" width="56" height="160" rx="4"/></g>
+<path d="M256 120 L398 228 V398 a14 14 0 0 1 -14 14 H128 a14 14 0 0 1 -14 -14 V228 Z" fill="url(#hl_gd)" mask="url(#hl_pm)"/>
+<path d="M256 120 L114 228 V398 a14 14 0 0 0 14 14 H256 Z" fill="#fff" opacity=".18" mask="url(#hl_pm)"/>
+<path d="M256 150 L370 238" fill="none" stroke="#0F2250" stroke-opacity=".18" stroke-width="4" stroke-linecap="round"/>
+<path d="M84 240 L256 96 L428 240" fill="none" stroke="url(#hl_sv)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M84 240 L256 96 L428 240" fill="none" stroke="#06112B" stroke-opacity=".25" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 8)"/>
+<circle cx="256" cy="318" r="84" fill="none" stroke="#0F2250" stroke-opacity=".22" stroke-width="3"/>
+<rect x="92" y="438" width="328" height="9" rx="4.5" fill="url(#hl_sv)" opacity=".92"/>
+<circle cx="256" cy="76" r="7" fill="url(#hl_gd)"/>
+</svg>
+
+      <span class="lgx"><span class="lgt">مشاور<b>پلاس</b></span><span class="lgu"></span><span class="lge">MOSHAVER PLUS</span></span>
+    </button>
+    
+  </div>
+  <div class="hdb"><span class="hbtns"><button class="mnb" data-h="menu">☰ منو</button><button class="mnb" data-h="settings">⚙ تنظیمات</button></span><span class="tag">دستیار هوشمند مشاورین املاک</span></div>
+</header>
+<div class="wrap" id="app"></div>
+<div class="bar" id="bar"><div class="in">
+  <div class="nav"><button data-a="prev">هفته قبل</button><button class="me" data-a="now">این هفته</button><button data-a="next">هفته بعد</button></div>
+  <label class="jump">رفتن به تاریخ: <input type="date" id="jump"></label>
+</div></div>
+
+<script src="app.js"></script>
+<script>if("serviceWorker" in navigator&&location.protocol.indexOf("http")===0){navigator.serviceWorker.register("sw.js").catch(function(){})}</script>
+</body>
+</html>
